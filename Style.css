@@ -1,0 +1,12 @@
+#title{
+    color: rgb(131, 42, 42);
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+}
+body{
+    background-color:bisque
+}
+.inline {
+  display: inline;
+  margin-right: 10px;
+}
